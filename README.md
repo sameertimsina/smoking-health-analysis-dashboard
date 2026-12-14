@@ -69,7 +69,7 @@ The following DAX measures were used:
 
 ## 5. Dashboard Preview
 
-![Smoking and Patient Health Dashboard](screenshots/dashboard.png)
+![Smoking and Patient Health Dashboard](smoking-health-analysis-dashboard/screenshots/dashboard)
 
 ## 6. Key Findings
 
